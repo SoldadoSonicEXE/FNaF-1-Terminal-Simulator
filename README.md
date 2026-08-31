@@ -1,5 +1,9 @@
 # Simulador Lógico de FNaF 1 (Terminal Edition)
 
+[🎬 Ver demostración en video del código funcionando aquí]
+
+https://youtu.be/MjUzZTVWNJg
+
 Un simulador basado en texto que recrea la lógica interna, matemáticas y mecánicas de supervivencia de **Five Nights at Freddy's 1**. 
 
 Este proyecto fue construido sin el uso de motores gráficos (como Unity o Clickteam) ni librerías visuales (como Pygame). El objetivo de este proyecto es demostrar el dominio del **Backend y la Arquitectura de Sistemas**, ejecutando el núcleo lógico del juego (IA, RNG, máquinas de estado y Game Loop) puramente a través de la consola de Python.
